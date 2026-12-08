@@ -51,8 +51,12 @@ export default function HeaderNav({ lang, setLang, activeRoute = "" }) {
           aria-label="SynapForge Home"
         >
           <img
-            src="/brand/logo_primary.jpg"
+            src="/brand/synapforge-wordmark-light.png"
             alt="SynapForge"
+            width="224"
+            height="34"
+            fetchPriority="high"
+            decoding="async"
             className="brand-logo"
           />
         </a>

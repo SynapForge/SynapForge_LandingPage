@@ -7,11 +7,11 @@ export const pick = (lang, vi, en) => (lang === "en" && en ? en : vi);
 
 export const T = {
   meta_title: {
-    vi: "SynapForge — Thiết kế Website Bán Hàng, AI & Chuyển Đổi Số cho Doanh Nghiệp | Đà Nẵng",
+    vi: "SynapForge — Thiết Kế Website Bán Hàng, AI & Chuyển Đổi Số Doanh Nghiệp | Đà Nẵng",
     en: "SynapForge — Web Design, Automation & AI for SMEs | Da Nang, Vietnam",
   },
   meta_desc: {
-    vi: "SynapForge thiết kế website bán hàng, tự động hóa đơn hàng & thanh toán, AI chăm khách 24/7 cho doanh nghiệp vừa & nhỏ tại Đà Nẵng. Báo giá 24h, bàn giao 30–60 ngày.",
+    vi: "SynapForge thiết kế website bán hàng cao cấp, sàn giao dịch, thanh toán VietQR tự động & AI chăm khách 24/7 tại Đà Nẵng. Báo giá 24h, bàn giao 100% mã nguồn.",
     en: "SynapForge builds e-commerce websites, order & payment automation, and 24/7 AI customer support for SMEs in Da Nang, Vietnam. Quote in 24h, delivery in 30–60 days.",
   },
 
@@ -118,8 +118,8 @@ export const T = {
   },
   h1_a: { vi: "Thiết kế website bán hàng,", en: "E-commerce websites," },
   h1_b: {
-    vi: "tự động hóa & trợ lý AI 24/7",
-    en: "automation & 24/7 AI assistants",
+    vi: "tự động hóa & trợ lý AI",
+    en: "automation & AI assistants",
   },
   sub_b: {
     vi: "Website bán hàng, thanh toán tự động, trợ lý AI chăm sóc khách 24/7.",
