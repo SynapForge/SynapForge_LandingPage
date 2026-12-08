@@ -183,7 +183,7 @@ textarea:focus-visible {
   color: inherit;
 }
 .brand-logo {
-  height: 38px;
+  height: 34px;
   width: auto;
   display: block;
 }
@@ -2635,7 +2635,7 @@ footer.footer-spec .brand-name {
     gap: 10px;
   }
   .brand-logo {
-    height: 28px;
+    height: 26px;
     width: auto;
   }
   .hero-in {

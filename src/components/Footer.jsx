@@ -8,10 +8,16 @@ export default function Footer({ lang, wide = false }) {
       <div className={wide ? "pp-wide" : "wrap"}>
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-[#dfd4be]">
           <div className="md:col-span-5">
-            <a href="/" className="brand inline-flex items-center gap-2.5 mb-3">
-              <span className="brand-name">
-                Synap<em style={{ color: "var(--orange-deep)" }}>Forge</em>
-              </span>
+            <a href="/" className="brand inline-flex items-center gap-2.5 mb-3" aria-label="SynapForge Home">
+              <img
+                src="/brand/synapforge-full-logo-light.png"
+                alt="SynapForge — Architect. Code. Forge. Scale."
+                width="200"
+                height="40"
+                loading="lazy"
+                decoding="async"
+                className="h-10 w-auto block"
+              />
             </a>
             <p className="text-[13px] text-[#524336] leading-relaxed max-w-[42ch] mb-3" style={{ textWrap: "pretty" }}>
               {lang === "vi"

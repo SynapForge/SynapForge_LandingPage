@@ -1,5 +1,5 @@
 # SynapForge Robots.txt
-# Domain: https://synapforge.id.vn
+# Domain: https://www.synapforge.id.vn
 
 User-agent: *
 Allow: /
@@ -32,4 +32,4 @@ User-agent: Applebot
 Allow: /
 
 # Sitemap declaration
-Sitemap: https://synapforge.id.vn/sitemap.xml
+Sitemap: https://www.synapforge.id.vn/sitemap.xml

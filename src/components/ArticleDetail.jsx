@@ -41,12 +41,16 @@ export default function ArticleDetail({ slug, lang, setLang }) {
       document.head.appendChild(script);
     }
 
+    const coverUrl = article.coverImage.startsWith("http")
+      ? article.coverImage
+      : `https://www.synapforge.id.vn${article.coverImage}`;
+
     const schemaData = {
       "@context": "https://schema.org",
       "@type": "TechArticle",
       headline: title,
       description: excerpt,
-      image: `https://synapforge.id.vn${article.coverImage}`,
+      image: coverUrl,
       datePublished: article.publishedDate,
       dateModified: article.modifiedDate,
       author: {
@@ -61,12 +65,14 @@ export default function ArticleDetail({ slug, lang, setLang }) {
         name: "SynapForge Venture Studio",
         logo: {
           "@type": "ImageObject",
-          url: "https://synapforge.id.vn/brand/logo_primary.jpg",
+          url: "https://www.synapforge.id.vn/brand/synapforge-full-logo-light.png",
+          width: 1426,
+          height: 288,
         },
       },
       mainEntityOfPage: {
         "@type": "WebPage",
-        "@id": `https://synapforge.id.vn/bai-viet/${article.slug}`,
+        "@id": `https://www.synapforge.id.vn/bai-viet/${article.slug}`,
       },
     };
 
